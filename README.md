@@ -1,3 +1,5 @@
+## I am putting this open source because it has been vibecoded. lmk if there is any issues.
+
 CoC 1.70 - NodeBrawl JavaScript server only
 
 Requires Node.js 18+ and MySQL.
