@@ -1,4 +1,4 @@
-Clash of Clans v1.70
+## Clash of Clans v1.70
 
 Requires Node.js 18+ and MySQL.
 
