@@ -1,0 +1,19 @@
+{
+  "host": "0.0.0.0",
+  "port": 9349,
+  "publicHost": "PUT UR PUBLIC IP HERE",
+  "mysql": {
+    "host": "127.0.0.1",
+    "user": "root",
+    "password": "",
+    "database": "coc_170"
+  },
+  "defaults": {
+    "name": "NIGGER",
+    "level": 1,
+    "gold": 500000,
+    "elixir": 500000,
+    "diamonds": 1000
+  },
+  "clientVariant": "arm64-retro"
+}
